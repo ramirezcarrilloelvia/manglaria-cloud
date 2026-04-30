@@ -1,0 +1,18 @@
+bronze:
+  art: art_bronze
+  ctd_local: ctd_local_bronze
+  ctd_remote: ctd_remote_bronze
+
+gapfilling:
+  gapfilled: "{dataset}_gapfilled_s2"
+  flags: "{dataset}_gapfill_flags_s2"
+  validation: "{dataset}_gapfill_validation_s2"
+  summary: "{dataset}_gapfill_summary_s2"
+
+analysis:
+  psd: "{dataset}_psd_s3"
+  beta: "{dataset}_beta_s3"
+  alpha: "{dataset}_alpha_s3"
+  fi: "{dataset}_fi_s3"
+  graph: "{dataset}_graph_s3"
+  regimes: "{dataset}_regimes_s3"

@@ -1,0 +1,7 @@
+pandas
+numpy
+scipy
+scikit-learn
+pyyaml
+google-cloud-bigquery
+pyarrow
